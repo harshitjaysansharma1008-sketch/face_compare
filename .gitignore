@@ -1,0 +1,22 @@
+﻿venv/
+__pycache__/
+*.py[cod]
+.env
+.idea/
+.vscode/
+
+# ONNX models
+*.onnx
+*.onnx_data
+
+# Virtual environments
+venv/
+.venv/
+
+# ONNX models
+*.onnx
+*.onnx_data
+
+# Python cache
+__pycache__/
+*.pyc
